@@ -1,5 +1,7 @@
-         This is my file to practise the tag and release concept in git and GitHub :
-For this i am creating a local repo aand pushing + commiting all the changes .
+         This is my file to practice the tag and release concept in git and GitHub :
+For this i am creating a local repo and pushing + committing all the changes .
 
          Next commit: for git tag ad release :
-This third line is the line for the necxt commit and this commit will become the tag to release!!
+This third line is the line for the next commit and this commit will become the tag to release!!
+
+       FINALLY A GREAT THANK YOU FOR ALL!
